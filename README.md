@@ -13,3 +13,4 @@ Open [index.html](/Users/marienoelemechebe/Documents/New project/index.html) dir
 - [script.js](/Users/marienoelemechebe/Documents/New project/script.js): step transitions, glitch behaviors, fake verification flow, and reveal
 - [frame-16.png](/Users/marienoelemechebe/Documents/New project/frame-16.png): mockup artwork used in the landing collage
 # aprilfoolsday2026
+# aprilfoolsday2026
