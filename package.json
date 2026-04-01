@@ -4,5 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "npx serve ."
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
   }
 }
