@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Win an iPad - April Fools Experience</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-glow page-glow-left"></div>
+    <div class="page-glow page-glow-right"></div>
+
+    <main class="app-shell">
+      <section class="phone-frame">
+        <div class="screen-stack">
+          <section class="screen screen-active theme-landing" data-step="0">
+            <div class="screen-content screen-landing">
+              <a
+                class="landing-handle-link"
+                href="https://instagram.com/todaymariecreated/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Open @todaymariecreated on Instagram"
+              >
+                <img
+                  class="landing-handle"
+                  src="./todaymariecreated.png"
+                  alt="@todaymariecreated"
+                />
+              </a>
+              <h1>Your chance to be the<br />iPad kid of your dreams</h1>
+              <p class="lead">
+                Welcome! I&apos;m giving away my iPad Pro + Apple pencil<br />
+                to someone lucky* Could be you! Good luck :)
+              </p>
+
+              <img
+                class="landing-collage"
+                src="./group-1.png"
+                alt="Two overlapping iPad giveaway photos"
+              />
+
+              <p class="landing-inline-cta">
+                Click <button class="inline-link" id="real-start" type="button">here</button>
+                to enter the giveaway
+              </p>
+
+              <button class="primary-button" id="decoy-start" type="button">
+                Start
+              </button>
+              <p class="tooltip" id="start-tooltip" aria-live="polite"></p>
+
+              <button class="terms-link" id="open-terms" type="button">
+                *Terms and Conditions apply
+              </button>
+            </div>
+          </section>
+
+          <section class="screen theme-name" data-step="1">
+            <div class="screen-content screen-name">
+              <h2>What&apos;s your name?</h2>
+              <p class="step-note">Please type your name below</p>
+              <input
+                id="name-input"
+                class="text-input"
+                type="text"
+                maxlength="30"
+                autocomplete="off"
+                value="Name"
+              />
+              <p class="error-text" id="name-hint" aria-live="polite"></p>
+
+              <div class="nav-row">
+                <button class="ghost-button" data-back="0" type="button">
+                  Back
+                </button>
+                <button
+                  class="primary-button"
+                  data-next="2"
+                  id="name-next"
+                  type="button"
+                  aria-disabled="true"
+                >
+                  Next
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <section class="screen theme-birthday" data-step="2">
+            <div class="screen-content screen-birthday">
+              <h2>When&apos;s your birthday?</h2>
+              <p class="step-note">Precision is optional. Destiny is not.</p>
+
+              <div class="slider-row">
+                <label for="day-slider">Day</label>
+                <div class="slider-meta">
+                  <span>0</span>
+                  <span id="day-value">17</span>
+                  <span>31</span>
+                </div>
+                <input id="day-slider" type="range" min="0" max="31" value="17" />
+              </div>
+
+              <div class="select-row">
+                <label for="month-select">Month</label>
+                <select id="month-select"></select>
+              </div>
+
+              <div class="slider-row">
+                <label for="year-slider">Year</label>
+                <div class="slider-meta">
+                  <span>1970</span>
+                  <span id="year-value">2001</span>
+                  <span>2026</span>
+                </div>
+                <input
+                  id="year-slider"
+                  type="range"
+                  min="1970"
+                  max="2026"
+                  value="2001"
+                />
+              </div>
+
+              <p class="error-text" id="birthday-hint" aria-live="polite"></p>
+
+              <div class="nav-row">
+                <button class="ghost-button" data-back="1" type="button">
+                  Back
+                </button>
+                <button
+                  class="primary-button"
+                  data-next="3"
+                  id="birthday-next"
+                  type="button"
+                  aria-disabled="true"
+                >
+                  Next
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <section class="screen theme-handle" data-step="3">
+            <div class="screen-content screen-handle">
+              <h2>What&apos;s your IG handle?</h2>
+              <p class="step-note">Just so I can contact you when you win!</p>
+
+              <div class="handle-builder">
+                <div class="handle-fields" id="handle-fields"></div>
+                <button class="plus-button" id="add-handle-segment" type="button">
+                  +
+                </button>
+              </div>
+              <button class="clear-handle" id="clear-handle" type="button">
+                clear all
+              </button>
+
+              <p class="error-text" id="handle-hint" aria-live="polite"></p>
+
+              <div class="nav-row">
+                <button class="ghost-button" data-back="2" type="button">
+                  Back
+                </button>
+                <button
+                  class="primary-button"
+                  data-next="4"
+                  id="handle-next"
+                  type="button"
+                  aria-disabled="true"
+                >
+                  Next
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <section class="screen theme-email" data-step="4">
+            <div class="screen-content screen-email">
+              <h2>What&apos;s your Email?</h2>
+              <p class="step-note">idk i might mail you or wuteva</p>
+
+              <input
+                id="email-prefix"
+                class="text-input"
+                type="text"
+                maxlength="40"
+                autocomplete="off"
+                value="Email"
+              />
+
+              <div class="select-stack">
+                <select id="email-domain"></select>
+                <select id="email-extension"></select>
+              </div>
+
+              <p class="error-text" id="email-hint" aria-live="polite"></p>
+
+              <div class="nav-row">
+                <button class="ghost-button" data-back="3" type="button">
+                  Back
+                </button>
+                <button
+                  class="primary-button"
+                  id="email-submit"
+                  type="button"
+                  aria-disabled="true"
+                >
+                  Submit
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <section class="screen theme-camera" data-step="5">
+            <div class="screen-content screen-camera">
+              <h2>Are you human?</h2>
+              <p class="step-note">Place your face in the oval for face verification</p>
+
+              <div class="camera-stage" id="camera-stage">
+                <div class="camera-oval">
+                  <video
+                    class="camera-video"
+                    id="camera-video"
+                    autoplay
+                    playsinline
+                    muted
+                  ></video>
+                  <div class="camera-placeholder" id="camera-placeholder">
+                    Camera access needed
+                  </div>
+                  <div class="camera-noise"></div>
+                  <div class="camera-reflection"></div>
+                  <div class="camera-scanline"></div>
+                </div>
+              </div>
+              <div class="camera-freeze-label" id="camera-status">
+                Hold still... almost there...
+              </div>
+
+              <button class="primary-button" id="verify-face" type="button">
+                Start verification
+              </button>
+            </div>
+          </section>
+
+          <section class="screen theme-reveal" data-step="6">
+            <div class="screen-content screen-reveal">
+              <div class="frozen-shot" id="frozen-shot">
+                <img class="frozen-image" id="frozen-image" alt="Frozen face verification frame" />
+                <div class="camera-noise"></div>
+                <div class="camera-reflection"></div>
+              </div>
+
+              <div class="reveal-card">
+                <h2>This is the face of someone who just got April Fooled lol</h2>
+                <p class="reveal-copy">
+                  No data was saved. No iPad was won. Your patience, however,
+                  was incredibly brave.
+                </p>
+                <p class="reveal-signoff">lots of love &amp; mischief,</p>
+                <a
+                  class="reveal-handle-link"
+                  href="https://instagram.com/todaymariecreated/"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Open @todaymariecreated on Instagram"
+                >
+                  <img
+                    class="reveal-handle"
+                    src="./todaymariecreated.png"
+                    alt="@todaymariecreated"
+                  />
+                </a>
+
+                <div class="reveal-actions">
+                  <button class="primary-button" id="share-prank" type="button">
+                    Send this to someone else
+                  </button>
+                  <button class="ghost-button" id="restart-flow" type="button">
+                    Restart
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal-backdrop hidden" id="terms-modal" aria-hidden="true">
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="terms-title">
+        <button class="close-modal" id="close-terms" aria-label="Close terms">
+          ×
+        </button>
+        <h3 id="terms-title">T&amp;Cs</h3>
+        <div class="terms-row">
+          <div class="terms-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M12 2.5 19.5 5v6.1c0 5.1-3.2 9.7-7.5 11.4-4.3-1.7-7.5-6.3-7.5-11.4V5L12 2.5Z"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <p class="terms-primary">None of your data is saved, pinky promise</p>
+        </div>
+        <p class="terms-secondary">
+          &quot;You may or may not win an iPad Pro + Apple Pencil. This may or
+          may not be a lil jokey joke. You may or may not be April fooled at
+          the end of this. I plead the fifth :)&quot;
+        </p>
+      </div>
+    </div>
+
+    <div class="screen-flash hidden" id="screen-flash"></div>
+    <audio id="camera-flash-audio" preload="auto" src="./camera-flash.m4a"></audio>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
