@@ -1,3 +1,8 @@
+import { inject } from '@vercel/analytics';
+
+// Inject Vercel Web Analytics
+inject();
+
 const screens = Array.from(document.querySelectorAll(".screen"));
 const decoyStart = document.getElementById("decoy-start");
 const startTooltip = document.getElementById("start-tooltip");

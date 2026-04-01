@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Win an iPad</title>
     <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "@vercel/analytics": "./node_modules/@vercel/analytics/dist/index.mjs"
+        }
+      }
+    </script>
   </head>
   <body>
     <div class="page-glow page-glow-left"></div>
@@ -319,6 +326,6 @@
     <div class="screen-flash hidden" id="screen-flash"></div>
     <audio id="camera-flash-audio" preload="auto" src="./camera-flash.m4a"></audio>
 
-    <script src="./script.js"></script>
+    <script type="module" src="./script.js"></script>
   </body>
 </html>
